@@ -1,0 +1,74 @@
+2023/02/21 16:01 ---------------------------------
+sl4 ver 4.0
+updates:
+  - acoustical feature calculation changed to limit frequency range between 1000 and 12000 Hz 
+
+2023/01/20 13:30 ---------------------------------
+sl3 ver 3.4
+updates:
+  - output handles for internal functions by calling "feval('sl3',function_name)"
+  - FLAC file can be used instead of WAV file
+
+2022/12/29 15:50 ---------------------------------
+sl3 ver 3.3
+updates:
+  - "split syllable" function implemented in various modification 'v'
+  - can select to read "song" elements only at initial process
+  - segspccoef data type has been changed from cell to mat
+
+2022/12/12 16:07 ---------------------------------
+sl3 ver 3.2
+updates:
+  - faster drawing for element spectrogram
+
+2022/12/08 22:27 ---------------------------------
+sl3 ver 3.1
+updates:
+  - added automatic classification by t-SNE + k-medoid
+       in various manipulation ('v') - 2
+  - added manual classification on 2-d feature space
+       in various manipulation ('v') - 3
+  ** recommend to remove noise elements before doing these processes **
+
+2022/11/28 16:37 ---------------------------------
+created new version sl3
+sl3 ver 3.0
+updates:
+  - bug fixed for offset time in label files
+  - reduced computation load by compressing spectrogram with PCA
+  - improved classification (propagation) accuracy by fixing normalization problem, 
+      and changing acoustical features (remove "abs" from dA)
+  - implemented to import label assignment from other .mat file
+  - implemented to merge two successive syllables
+
+2022/11/04 18:11 ---------------------------------
+sl2 ver 2.20
+updates
+ - fixed error during closing window
+ - fixed transition probability analysis problem
+ - replaced classification algorithm with "liblinear"
+ - implemented "Imported" option in propagate fucntion
+
+future update list
+ - merge 2-3 successive syllables 
+    - realign segonoff
+    - need to change .seg and .lab files
+    - recalculate spectrogram and acoustical features
+ - use SAP features for acoutical feature trace analysis
+ - reduce computation load during sldat.mat save/load by separating segspcgrm
+
+2022/09/18 16:40 --------------------------------
+sl2  ver 2.10
+updates
+ - transition probability analysis implemented ('a' -> '1')  
+ - key command for jumping to first and last syllable
+ - faster label save
+ - bug fixed in ordering by acoustic similarity
+
+future update list
+ - merge 2-3 successive syllables 
+    - realign segonoff
+    - need to change .seg and .lab files
+    - recalculate spectrogram and acoustical features
+ - "Imported" option in propagate fucntion
+ - use SAP features for acoutical feature trace analysis
